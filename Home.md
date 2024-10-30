@@ -3,11 +3,11 @@
 # Description
   This is the Wiki Portion of my Third Assignment.
 # Table of contents
-<a href='#installation'>Installation</a>
-<a href='#usage'>Usage</a>
-<a href='#contribution'>Contribution</a>
-<a href='#credits'>Credits</a>
-<a href='#license'>Liences</a>
+<a href='#installation'>Installation</a> <br>
+<a href='#usage'>Usage</a> <br>
+<a href='#contribution'>Contribution</a> <br>
+<a href='#credits'>Credits</a> <br>
+<a href='#license'>Liences</a> <br>
 
 <h1 id='installation'>Installation</h1>
 <p>Once you have successfully installed the project, you can start utilizing its features and functionalities. For web applications, launch the development server by running npm start in your terminal, which will typically host the application on http://localhost:3000. From there, you can interact with the app through your web browser. If you're working with a command-line tool or a script, you can execute it by running python script.py or node app.js, depending on the project type. Make sure to check the specific usage instructions in the README file, as it may include examples of commands, configurations, or API endpoints that you can use. Feel free to explore the features and experiment with the options available; your feedback and contributions are always welcome!</p>
